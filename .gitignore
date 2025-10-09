@@ -1,0 +1,15 @@
+# Maven
+/target/
+*.class
+*.log
+
+# IDEs
+/.idea/
+/nbproject/private/
+/.vscode/
+/*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
